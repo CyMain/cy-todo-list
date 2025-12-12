@@ -1,0 +1,143 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: monospace;
+}
+
+#root, body, html{
+  min-width: 100vw;
+  min-height: 100dvh;
+  overflow-x: hidden;
+}
+
+.app-header{
+  text-align: center;
+  >h1{
+    text-align: center;
+    margin: 1rem 0;
+  }
+}
+
+#list-display-view{
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  >*{
+    width: 80%;
+    max-width: 80%;
+  }
+  >#search-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.2rem 0.4rem;
+    height: clamp(2.5rem, 3vw, 3.5rem);
+    >*{
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    >#search-bar{
+      flex: 4;
+    }
+    >#search-button{
+      flex: 1;
+      min-width: 4rem;
+    }
+  }
+}
+
+#list-container{
+  margin: auto;
+  padding: 0.4rem 0;
+}
+
+#todo-list{
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  >.todo-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 0.3rem;
+  }
+}
+
+.todo-item{
+  padding: 0.5rem;
+  min-height: 5.4rem;
+  >.item-container{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 0.4rem;
+    >.item-details{
+      width: 80%;
+      >.item-title, >.item-desc{
+        margin-bottom: 0.2rem;
+      }
+      >.item-desc{
+        font-size: clamp(0.8rem, 1vw, 1rem);
+        color: gray;
+      }
+      >.item-bottom{
+        display: flex;
+        justify-content: space-between;
+      }
+    }
+    >.item-buttons  {
+      width: 20%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 0.2rem;
+      >button{
+        height: 1ren;
+        display: flex;
+        justify-content: center;
+      }
+    }
+  }
+}
+
+.todo-edit-create-view{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  >*{
+    width: 80%;
+  }
+  >h1{
+    text-align: center;
+  }
+  >fieldset{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.5rem;
+    >label{
+      font-weight: bold;
+    }
+    input, >textarea, select{
+      padding: 0.4rem;
+      font-size: 1rem;
+    }
+    >.tag-options{
+      display: flex;
+      gap:0.4rem
+    }
+    >.tag-option{
+      display: flex;
+      flex-direction: column;
+    }
+  }
+}
